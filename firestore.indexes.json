@@ -1,0 +1,23 @@
+{
+  "indexes": [
+    {
+      "comment": "Client subscribes: generations where uid == myUid orderBy createdAt desc (MASTER_PLAN §2 Realtime).",
+      "collectionGroup": "generations",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "uid", "order": "ASCENDING" },
+        { "fieldPath": "createdAt", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "comment": "expireSubscriptions cron: profiles where isPro == true && proExpiresAt < now (K12.2).",
+      "collectionGroup": "profiles",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "isPro", "order": "ASCENDING" },
+        { "fieldPath": "proExpiresAt", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

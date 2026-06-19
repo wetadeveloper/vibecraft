@@ -1,0 +1,46 @@
+rules_version = '2';
+
+// MASTER_PLAN §2 — kritik politika (birebir).
+// Tüm yazma işlemleri Functions (admin SDK) üzerinden yapılır; istemci yalnız
+// kendi verisini OKUR. Hiçbir client write'ı kurallardan geçmez.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /profiles/{uid} {
+      allow read:  if request.auth.uid == uid;
+      allow create, update: if false;          // sadece Functions yazar (admin SDK)
+
+      // Promo tek-kullanım kaydı (K12.3). Sadece Functions yazar; istemci
+      // okuyamaz — tekrar-kullanım kontrolü sunucu tarafında yapılır.
+      match /redeemedCodes/{code} {
+        allow read, write: if false;
+      }
+    }
+
+    // Promo kodlar (K12.3) — konsoldan yönetilir, yalnız Functions okur/yazar.
+    // İstemci kodu doğrudan göremez/değiştiremez; redeemPromoCode callable kullanır.
+    match /promoCodes/{code} {
+      allow read, write: if false;
+    }
+
+    match /generations/{id} {
+      allow read:   if request.auth.uid == resource.data.uid;     // kullanıcı sadece kendi üretimlerini görür
+      allow create, update, delete: if false;                     // tüm yazma Functions üzerinden
+    }
+
+    // Paylaşılan parçalar (K14.2) — herkese açık OKUMA (giriş gerektirmez), yazma
+    // yok. Yalnız shareGeneration callable (admin SDK) yazar. ⚠️ trackUrl public
+    // olur; mock asset://demo güvenli, gerçek seste (K16) Storage signed URL şart.
+    match /shared/{id} {
+      allow read:  if true;
+      allow write: if false;
+    }
+
+    // Günün teması (K15.1) — giriş yapmış kullanıcı OKUR; yazma yok. Yalnız
+    // dailyChallenge onSchedule (admin SDK) yazar. Public veri (prompt/mood/tema).
+    match /challenges/{date} {
+      allow read:  if request.auth != null;
+      allow write: if false;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "demo-vibecraft",
+    "prod": "vibecraft-2c9a2"
+  }
+}
