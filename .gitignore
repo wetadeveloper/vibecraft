@@ -54,3 +54,7 @@ app.*.map.json
 firebase-debug.log
 firestore-debug.log
 ui-debug.log
+
+# Kişisel master plan / şablon — repoya dahil edilmiyor.
+/MASTER_PLAN.md
+/MASTER_PLAN_TEMPLATE.md
