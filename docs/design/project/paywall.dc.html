@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;background:#E7E2DA;font-family:'Hanken Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+  :root{ --bg:#FAF6F0; --surface:#FFFFFF; --surface-2:#F2EADF; --primary:#FF5A2C; --on-primary:#241A12; --text:#211B15; --text-muted:#6E6256; --border:#E8DFD2; --success:#1C8C57; --danger:#C42E1C; --wave:#FF5A2C; }
+  [data-theme="dark"]{ --bg:#17130F; --surface:#211B16; --surface-2:#2B241D; --primary:#FF6B3C; --on-primary:#1A1107; --text:#F4EEE6; --text-muted:#A99C8C; --border:#372F28; --success:#34C77B; --danger:#FF6B5C; --wave:#FF6B3C; }
+  @keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+</style>
+</helmet>
+
+<div style="min-width:100%;width:max-content;min-height:100vh;box-sizing:border-box;padding:48px;background:#E7E2DA;">
+
+  <!-- title -->
+  <div style="display:flex;align-items:flex-end;gap:14px;margin-bottom:8px;">
+    <div style="display:flex;align-items:center;gap:9px;">
+      <span style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:2px solid #d8cfbf;">
+        <svg width="20" height="20" viewBox="0 0 34 34" fill="none" stroke="#FF5A2C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 L11 24 Q12 26 13.5 24 L17 8 Q18 4 19.5 8 L23 24 Q24.5 26 26 23 L30 11"/></svg>
+      </span>
+      <span style="font:700 26px/1 'Bricolage Grotesque';letter-spacing:-.025em;color:#231a12;">vibecraft</span>
+    </div>
+    <span style="font:600 16px/1.2 'Hanken Grotesk';color:#8a8174;padding-bottom:2px;">Paywall · Pro'ya Geç</span>
+  </div>
+  <p style="margin:0 0 8px;font:400 14px/1.5 'Hanken Grotesk';color:#6b6358;max-width:600px;">Krediler bitince nazikçe açılan ekran. Anayasaya sadık: yalnız semantik token'lar, tek imza aksanı <b style="color:#FF5A2C;font-weight:700;">spark (mercan)</b>, akışkan vibe akışı motifi ve C "v" monogramı. Mor/violet yok, agresif satış tonu yok.</p>
+
+  <!-- ROW -->
+  <div style="display:flex;gap:36px;align-items:flex-start;margin-top:30px;">
+
+    <!-- ============ FRAME 1 · PAYWALL ANA (light) ============ -->
+    <div style="display:flex;flex-direction:column;gap:14px;flex:none;width:390px;">
+      <div style="font:600 13px/1.3 'Hanken Grotesk';color:#3a342c;">01 · Paywall — ana (kredi bitti)</div>
+      <div data-theme="light" style="width:390px;height:852px;background:var(--bg);color:var(--text);border-radius:46px;overflow:hidden;box-shadow:0 40px 70px -24px rgba(40,28,16,.45),0 0 0 10px #0d0b09,0 0 0 11px #2c2823;position:relative;display:flex;flex-direction:column;">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 26px 6px;font:600 13px/1 'Hanken Grotesk';color:var(--text);flex:none;"><span>9:41</span><div style="display:flex;gap:6px;align-items:center;"><svg width="16" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg><svg width="15" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 4.5 A 10 10 0 0 1 15 4.5"/><path d="M3.6 7 A 6.2 6.2 0 0 1 12.4 7"/><path d="M6.2 9.4 A 2.6 2.6 0 0 1 9.8 9.4"/></svg><svg width="23" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.6" y="0.6" width="21" height="10.8" rx="2.8" stroke="currentColor" stroke-width="1.1" opacity="0.4"/><rect x="2.2" y="2.2" width="16" height="7.6" rx="1.6" fill="currentColor"/><rect x="23" y="4" width="1.6" height="4" rx="0.8" fill="currentColor" opacity="0.4"/></svg></div></div>
+
+        <!-- close + restore -->
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 22px 0;flex:none;">
+          <button aria-label="Kapat" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:-6px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+          </button>
+          <button style="height:36px;padding:0 4px;border:none;background:transparent;color:var(--text-muted);font:600 13px/1 'Hanken Grotesk';cursor:pointer;">Satın alımları geri yükle</button>
+        </div>
+
+        <div style="flex:1;overflow:hidden;display:flex;flex-direction:column;padding:6px 22px 0;">
+          <!-- gentle credit note -->
+          <div style="display:inline-flex;align-self:flex-start;align-items:center;gap:7px;padding:6px 12px 6px 9px;border-radius:999px;background:color-mix(in oklab, var(--primary) 12%, var(--surface));border:1px solid color-mix(in oklab, var(--primary) 26%, var(--border));margin-top:4px;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="var(--primary)"><path d="M12 2 L13.8 9.4 L21 11.2 L13.8 13 L12 22 L10.2 13 L3 11.2 L10.2 9.4 Z"/></svg>
+            <span style="font:600 12.5px/1 'Hanken Grotesk';color:var(--text);">3/3 ücretsiz kredini kullandın</span>
+          </div>
+
+          <!-- signature wave + headline -->
+          <div style="height:34px;color:var(--primary);margin-top:16px;">{{ topWaveA }}</div>
+          <h1 style="margin:14px 0 0;font:700 29px/1.08 'Bricolage Grotesque';letter-spacing:-.025em;text-wrap:balance;">Sınırların kalksın,<br>üretmeye devam et.</h1>
+          <p style="margin:9px 0 0;font:400 14.5px/1.5 'Hanken Grotesk';color:var(--text-muted);">İlk şarkıların harikaydı. Pro ile akışını hiç durdurma — beklemeden, dilediğin kadar üret.</p>
+
+          <!-- value list -->
+          <div style="display:flex;flex-direction:column;gap:13px;margin-top:18px;">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:color-mix(in oklab, var(--primary) 13%, var(--surface));flex:none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round"><path d="M6 12 C6 8.5 9.5 8.5 12 12 C14.5 15.5 18 15.5 18 12 C18 8.5 14.5 8.5 12 12 C9.5 15.5 6 15.5 6 12 Z"/></svg></span>
+              <div><div style="font:600 14.5px/1.2 'Hanken Grotesk';">Sınırsız üretim</div><div style="font:400 12.5px/1.35 'Hanken Grotesk';color:var(--text-muted);margin-top:1px;">Kredi saymadan dilediğin kadar şarkı</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:color-mix(in oklab, var(--primary) 13%, var(--surface));flex:none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 L4 14 h7 l-1 8 9-12 h-7 z"/></svg></span>
+              <div><div style="font:600 14.5px/1.2 'Hanken Grotesk';">Öncelikli hızlı kuyruk</div><div style="font:400 12.5px/1.35 'Hanken Grotesk';color:var(--text-muted);margin-top:1px;">Sıranı bekleme, parçan önce hazır olsun</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:color-mix(in oklab, var(--primary) 13%, var(--surface));flex:none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 C5 5.5 8 5.5 11 12 C14 18.5 17 18.5 20 12 C20.7 10.5 21.3 10 22 10"/></svg></span>
+              <div><div style="font:600 14.5px/1.2 'Hanken Grotesk';">Daha uzun, yüksek kaliteli parçalar</div><div style="font:400 12.5px/1.35 'Hanken Grotesk';color:var(--text-muted);margin-top:1px;">Stüdyo kalitesi, tam uzunlukta şarkılar</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:color-mix(in oklab, var(--primary) 13%, var(--surface));flex:none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 l7 3 v5 c0 4.6-3.2 7.7-7 9 c-3.8-1.3-7-4.4-7-9 V6 z"/><path d="M9 12 l2 2 l4-4.5"/></svg></span>
+              <div><div style="font:600 14.5px/1.2 'Hanken Grotesk';">Ticari kullanım hakkı</div><div style="font:400 12.5px/1.35 'Hanken Grotesk';color:var(--text-muted);margin-top:1px;">Ürettiğin müziği özgürce yayınla</div></div>
+            </div>
+          </div>
+
+          <!-- plan tabs -->
+          <div style="display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--surface-2);margin-top:20px;flex:none;">
+            <button style="flex:1;height:36px;border:none;border-radius:10px;background:var(--surface);color:var(--text);font:600 13px/1 'Hanken Grotesk';cursor:pointer;box-shadow:0 1px 2px rgba(40,28,16,.08);">Abonelik</button>
+            <button style="flex:1;height:36px;border:none;border-radius:10px;background:transparent;color:var(--text-muted);font:600 13px/1 'Hanken Grotesk';cursor:pointer;">Kredi paketi</button>
+          </div>
+
+          <!-- plan cards -->
+          <div style="display:flex;gap:11px;margin-top:12px;flex:none;">
+            <button style="flex:1;text-align:left;position:relative;border:1.5px solid var(--border);border-radius:18px;background:var(--surface);padding:15px 14px 14px;cursor:pointer;">
+              <div style="display:flex;align-items:center;justify-content:space-between;"><span style="font:600 14px/1 'Hanken Grotesk';color:var(--text-muted);">Aylık</span><span style="width:19px;height:19px;border-radius:50%;border:2px solid var(--border);"></span></div>
+              <div style="display:flex;align-items:baseline;gap:3px;margin-top:14px;"><span style="font:700 26px/1 'Bricolage Grotesque';letter-spacing:-.02em;">₺149</span><span style="font:500 13px/1 'Hanken Grotesk';color:var(--text-muted);">/ay</span></div>
+              <div style="font:400 12px/1.3 'Hanken Grotesk';color:var(--text-muted);margin-top:5px;">Her ay yenilenir</div>
+            </button>
+            <button style="flex:1;text-align:left;position:relative;border:1.5px solid var(--primary);border-radius:18px;background:color-mix(in oklab, var(--primary) 7%, var(--surface));padding:15px 14px 14px;cursor:pointer;box-shadow:0 12px 26px -12px var(--primary);">
+              <div style="position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:4px 11px;border-radius:999px;background:var(--primary);color:var(--on-primary);font:700 10.5px/1 'Hanken Grotesk';letter-spacing:.02em;box-shadow:0 4px 10px -3px var(--primary);">EN POPÜLER</div>
+              <div style="display:flex;align-items:center;justify-content:space-between;"><span style="font:700 14px/1 'Hanken Grotesk';color:var(--text);">Yıllık</span><span style="display:flex;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:var(--primary);"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--on-primary)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 l4.5 4.5 L19 7"/></svg></span></div>
+              <div style="display:flex;align-items:baseline;gap:3px;margin-top:14px;"><span style="font:700 26px/1 'Bricolage Grotesque';letter-spacing:-.02em;">₺89</span><span style="font:500 13px/1 'Hanken Grotesk';color:var(--text-muted);">/ay</span></div>
+              <div style="font:600 12px/1.3 'Hanken Grotesk';color:var(--text);margin-top:5px;">%40 tasarruf · <span style="color:var(--text-muted);font-weight:500;">₺1.069/yıl</span></div>
+            </button>
+          </div>
+        </div>
+
+        <!-- CTA + fine print -->
+        <div style="padding:14px 22px 22px;flex:none;background:linear-gradient(0deg, var(--bg) 70%, transparent);">
+          <button style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:54px;border:none;border-radius:16px;background:var(--primary);color:var(--on-primary);font:700 16.5px/1 'Hanken Grotesk';cursor:pointer;box-shadow:0 10px 24px -8px var(--primary);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 L13.8 9.4 L21 11.2 L13.8 13 L12 22 L10.2 13 L3 11.2 L10.2 9.4 Z"/></svg>
+            Pro'ya Geç
+          </button>
+          <div style="text-align:center;font:500 12px/1.5 'Hanken Grotesk';color:var(--text-muted);margin-top:11px;">İstediğin an iptal et · 7 gün ücretsiz</div>
+          <div style="display:flex;align-items:center;justify-content:center;gap:8px;font:500 11.5px/1 'Hanken Grotesk';color:var(--text-muted);margin-top:7px;"><span style="text-decoration:underline;text-underline-offset:2px;">Şartlar</span><span style="opacity:.5;">·</span><span style="text-decoration:underline;text-underline-offset:2px;">Gizlilik</span></div>
+        </div>
+      </div>
+      <div style="font:400 13.5px/1.5 'Hanken Grotesk';color:#6b6358;max-width:360px;">Kapı her zaman açık: 44px kapatma butonu sol üstte, baskı yok. "Aha" anını yaşamış kullanıcıya değer listesi + spark dalga ile devam daveti; vurgulu yıllık kart seçili gelir.</div>
+    </div>
+
+    <!-- ============ FRAME 2 · KREDİ PAKETİ varyantı ============ -->
+    <div style="display:flex;flex-direction:column;gap:14px;flex:none;width:390px;">
+      <div style="font:600 13px/1.3 'Hanken Grotesk';color:#3a342c;">02 · Paywall — kredi paketi varyantı</div>
+      <div data-theme="light" style="width:390px;height:852px;background:var(--bg);color:var(--text);border-radius:46px;overflow:hidden;box-shadow:0 40px 70px -24px rgba(40,28,16,.45),0 0 0 10px #0d0b09,0 0 0 11px #2c2823;position:relative;display:flex;flex-direction:column;">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 26px 6px;font:600 13px/1 'Hanken Grotesk';color:var(--text);flex:none;"><span>9:41</span><div style="display:flex;gap:6px;align-items:center;"><svg width="16" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg><svg width="15" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 4.5 A 10 10 0 0 1 15 4.5"/><path d="M3.6 7 A 6.2 6.2 0 0 1 12.4 7"/><path d="M6.2 9.4 A 2.6 2.6 0 0 1 9.8 9.4"/></svg><svg width="23" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.6" y="0.6" width="21" height="10.8" rx="2.8" stroke="currentColor" stroke-width="1.1" opacity="0.4"/><rect x="2.2" y="2.2" width="16" height="7.6" rx="1.6" fill="currentColor"/><rect x="23" y="4" width="1.6" height="4" rx="0.8" fill="currentColor" opacity="0.4"/></svg></div></div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 22px 0;flex:none;">
+          <button aria-label="Kapat" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:-6px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+          </button>
+          <button style="height:36px;padding:0 4px;border:none;background:transparent;color:var(--text-muted);font:600 13px/1 'Hanken Grotesk';cursor:pointer;">Satın alımları geri yükle</button>
+        </div>
+
+        <div style="flex:1;overflow:hidden;display:flex;flex-direction:column;padding:6px 22px 0;">
+          <div style="height:30px;color:var(--primary);margin-top:8px;">{{ topWaveB }}</div>
+          <h1 style="margin:14px 0 0;font:700 28px/1.08 'Bricolage Grotesque';letter-spacing:-.025em;text-wrap:balance;">Tek seferlik kredi,<br>abonelik istemiyorsan.</h1>
+          <p style="margin:9px 0 0;font:400 14.5px/1.5 'Hanken Grotesk';color:var(--text-muted);">Krediler süresizdir — istediğinde kullan. Abonelik yok, otomatik yenileme yok.</p>
+
+          <!-- plan tabs (kredi paketi active) -->
+          <div style="display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--surface-2);margin-top:20px;flex:none;">
+            <button style="flex:1;height:36px;border:none;border-radius:10px;background:transparent;color:var(--text-muted);font:600 13px/1 'Hanken Grotesk';cursor:pointer;">Abonelik</button>
+            <button style="flex:1;height:36px;border:none;border-radius:10px;background:var(--surface);color:var(--text);font:600 13px/1 'Hanken Grotesk';cursor:pointer;box-shadow:0 1px 2px rgba(40,28,16,.08);">Kredi paketi</button>
+          </div>
+
+          <!-- pack cards -->
+          <div style="display:flex;flex-direction:column;gap:12px;margin-top:14px;">
+            <button style="display:flex;align-items:center;gap:14px;text-align:left;border:1.5px solid var(--border);border-radius:18px;background:var(--surface);padding:15px;cursor:pointer;">
+              <span style="display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:13px;background:color-mix(in oklab, var(--primary) 12%, var(--surface));flex:none;"><svg width="22" height="22" viewBox="0 0 24 24" fill="var(--primary)"><path d="M12 2 L13.8 9.4 L21 11.2 L13.8 13 L12 22 L10.2 13 L3 11.2 L10.2 9.4 Z"/></svg></span>
+              <div style="flex:1;"><div style="font:700 17px/1.1 'Hanken Grotesk';">10 kredi</div><div style="font:400 12.5px/1.4 'Hanken Grotesk';color:var(--text-muted);margin-top:2px;">≈ 10 şarkı · ₺9,9 / kredi</div></div>
+              <div style="text-align:right;"><div style="font:700 19px/1 'Bricolage Grotesque';letter-spacing:-.02em;">₺99</div><span style="display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;border:2px solid var(--border);margin-top:8px;"></span></div>
+            </button>
+            <button style="display:flex;align-items:center;gap:14px;text-align:left;position:relative;border:1.5px solid var(--primary);border-radius:18px;background:color-mix(in oklab, var(--primary) 7%, var(--surface));padding:15px;cursor:pointer;box-shadow:0 12px 26px -12px var(--primary);">
+              <div style="position:absolute;top:-11px;left:18px;white-space:nowrap;padding:4px 11px;border-radius:999px;background:var(--primary);color:var(--on-primary);font:700 10.5px/1 'Hanken Grotesk';letter-spacing:.02em;box-shadow:0 4px 10px -3px var(--primary);">EN AVANTAJLI</div>
+              <span style="display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:13px;background:var(--primary);flex:none;"><svg width="22" height="22" viewBox="0 0 24 24" fill="var(--on-primary)"><path d="M12 2 L13.8 9.4 L21 11.2 L13.8 13 L12 22 L10.2 13 L3 11.2 L10.2 9.4 Z"/></svg></span>
+              <div style="flex:1;"><div style="font:700 17px/1.1 'Hanken Grotesk';">30 kredi</div><div style="font:600 12.5px/1.4 'Hanken Grotesk';color:var(--text);margin-top:2px;">≈ 30 şarkı · ₺8,3 / kredi · %16 ucuz</div></div>
+              <div style="text-align:right;"><div style="font:700 19px/1 'Bricolage Grotesque';letter-spacing:-.02em;">₺249</div><span style="display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:var(--primary);margin-top:8px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--on-primary)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 l4.5 4.5 L19 7"/></svg></span></div>
+            </button>
+          </div>
+
+          <!-- subscription nudge -->
+          <div style="display:flex;align-items:center;gap:10px;margin-top:16px;padding:13px 14px;border-radius:14px;background:var(--surface-2);border:1px solid var(--border);">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11 v5.5 M12 7.4 v.01"/></svg>
+            <span style="font:500 12.5px/1.4 'Hanken Grotesk';color:var(--text-muted);">Çok üretiyorsan <b style="color:var(--text);font-weight:700;">Yıllık abonelik</b> kredi başına çok daha hesaplı.</span>
+          </div>
+        </div>
+
+        <div style="padding:14px 22px 22px;flex:none;background:linear-gradient(0deg, var(--bg) 70%, transparent);">
+          <button style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:54px;border:none;border-radius:16px;background:var(--primary);color:var(--on-primary);font:700 16.5px/1 'Hanken Grotesk';cursor:pointer;box-shadow:0 10px 24px -8px var(--primary);">30 krediyi al · ₺249</button>
+          <div style="text-align:center;font:500 12px/1.5 'Hanken Grotesk';color:var(--text-muted);margin-top:11px;">Tek seferlik ödeme · krediler süresizdir</div>
+          <div style="display:flex;align-items:center;justify-content:center;gap:8px;font:500 11.5px/1 'Hanken Grotesk';color:var(--text-muted);margin-top:7px;"><span style="text-decoration:underline;text-underline-offset:2px;">Şartlar</span><span style="opacity:.5;">·</span><span style="text-decoration:underline;text-underline-offset:2px;">Gizlilik</span></div>
+        </div>
+      </div>
+      <div style="font:400 13.5px/1.5 'Hanken Grotesk';color:#6b6358;max-width:360px;">Aboneliğe hazır olmayan kullanıcı için kaçış yolu — aynı sekmeli yapı, tek seferlik paketler seçili. Nazik bir not yıllığa köprü kurar ama zorlamaz.</div>
+    </div>
+
+    <!-- ============ FRAME 3 · ONAY / PRO AKTİF ============ -->
+    <div style="display:flex;flex-direction:column;gap:14px;flex:none;width:390px;">
+      <div style="font:600 13px/1.3 'Hanken Grotesk';color:#3a342c;">03 · Onay — Pro aktif</div>
+      <div data-theme="light" style="width:390px;height:852px;background:var(--bg);color:var(--text);border-radius:46px;overflow:hidden;box-shadow:0 40px 70px -24px rgba(40,28,16,.45),0 0 0 10px #0d0b09,0 0 0 11px #2c2823;position:relative;display:flex;flex-direction:column;">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 26px 6px;font:600 13px/1 'Hanken Grotesk';color:var(--text);flex:none;"><span>9:41</span><div style="display:flex;gap:6px;align-items:center;"><svg width="16" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg><svg width="15" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 4.5 A 10 10 0 0 1 15 4.5"/><path d="M3.6 7 A 6.2 6.2 0 0 1 12.4 7"/><path d="M6.2 9.4 A 2.6 2.6 0 0 1 9.8 9.4"/></svg><svg width="23" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.6" y="0.6" width="21" height="10.8" rx="2.8" stroke="currentColor" stroke-width="1.1" opacity="0.4"/><rect x="2.2" y="2.2" width="16" height="7.6" rx="1.6" fill="currentColor"/><rect x="23" y="4" width="1.6" height="4" rx="0.8" fill="currentColor" opacity="0.4"/></svg></div></div>
+
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 34px;text-align:center;">
+          <!-- spark medallion -->
+          <div style="position:relative;width:108px;height:108px;display:flex;align-items:center;justify-content:center;">
+            <div style="position:absolute;inset:0;border-radius:50%;background:color-mix(in oklab, var(--primary) 14%, var(--surface));"></div>
+            <div style="position:absolute;inset:14px;border-radius:50%;background:var(--primary);box-shadow:0 14px 34px -10px var(--primary);display:flex;align-items:center;justify-content:center;animation:floaty 3s ease-in-out infinite;">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="var(--on-primary)"><path d="M12 2 L13.8 9.4 L21 11.2 L13.8 13 L12 22 L10.2 13 L3 11.2 L10.2 9.4 Z"/></svg>
+            </div>
+          </div>
+
+          <!-- elegant spark wave instead of confetti -->
+          <div style="width:260px;height:54px;color:var(--primary);margin-top:26px;opacity:.9;">{{ successWave }}</div>
+
+          <h1 style="margin:24px 0 0;font:700 32px/1.06 'Bricolage Grotesque';letter-spacing:-.03em;">Pro aktif.</h1>
+          <p style="margin:11px 0 0;font:400 15.5px/1.5 'Hanken Grotesk';color:var(--text-muted);max-width:280px;">Artık sınır yok. Aklındaki her vibe'ı, beklemeden şarkıya çevirebilirsin.</p>
+
+          <!-- unlimited badge -->
+          <div style="display:inline-flex;align-items:center;gap:8px;padding:9px 16px 9px 12px;border-radius:999px;background:color-mix(in oklab, var(--primary) 12%, var(--surface));border:1px solid color-mix(in oklab, var(--primary) 28%, var(--border));margin-top:24px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round"><path d="M6 12 C6 8.5 9.5 8.5 12 12 C14.5 15.5 18 15.5 18 12 C18 8.5 14.5 8.5 12 12 C9.5 15.5 6 15.5 6 12 Z"/></svg>
+            <span style="font:700 15px/1 'Hanken Grotesk';color:var(--text);">Sınırsız kredi</span>
+            <span style="font:500 13px/1 'Hanken Grotesk';color:var(--text-muted);">· Yıllık</span>
+          </div>
+        </div>
+
+        <div style="padding:14px 22px 22px;flex:none;">
+          <button style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:54px;border:none;border-radius:16px;background:var(--primary);color:var(--on-primary);font:700 16.5px/1 'Hanken Grotesk';cursor:pointer;box-shadow:0 10px 24px -8px var(--primary);">
+            Üretmeye başla
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </button>
+          <div style="text-align:center;font:500 12px/1.5 'Hanken Grotesk';color:var(--text-muted);margin-top:11px;">Makbuzun e-postana gönderildi</div>
+        </div>
+      </div>
+      <div style="font:400 13.5px/1.5 'Hanken Grotesk';color:#6b6358;max-width:360px;">Konfeti yerine zarif spark dalgası + nabız gibi atan madalyon. Sınırsız rozeti yeni değeri sabitler; tek CTA kullanıcıyı doğrudan üretime döndürür.</div>
+    </div>
+
+    <!-- ============ FRAME 4 · DARK varyant ============ -->
+    <div style="display:flex;flex-direction:column;gap:14px;flex:none;width:390px;">
+      <div style="font:600 13px/1.3 'Hanken Grotesk';color:#3a342c;">04 · Paywall — ana · dark tema</div>
+      <div data-theme="dark" style="width:390px;height:852px;background:var(--bg);color:var(--text);border-radius:46px;overflow:hidden;box-shadow:0 40px 70px -24px rgba(0,0,0,.6),0 0 0 10px #050403,0 0 0 11px #241f1a;position:relative;display:flex;flex-direction:column;">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 26px 6px;font:600 13px/1 'Hanken Grotesk';color:var(--text);flex:none;"><span>9:41</span><div style="display:flex;gap:6px;align-items:center;"><svg width="16" height="10" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg><svg width="15" height="10" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 4.5 A 10 10 0 0 1 15 4.5"/><path d="M3.6 7 A 6.2 6.2 0 0 1 12.4 7"/><path d="M6.2 9.4 A 2.6 2.6 0 0 1 9.8 9.4"/></svg><svg width="23" height="11" viewBox="0 0 25 12" fill="none"><rect x="0.6" y="0.6" width="21" height="10.8" rx="2.8" stroke="currentColor" stroke-width="1.1" opacity="0.4"/><rect x="2.2" y="2.2" width="16" height="7.6" rx="1.6" fill="currentColor"/><rect x="23" y="4" width="1.6" height="4" rx="0.8" fill="currentColor" opacity="0.4"/></svg></div></div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 22px 0;flex:none;">
+          <button aria-label="Kapat" style="display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:-6px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6 L18 18 M18 6 L6 18"/></svg>
+          </button>
+          <button style="height:36px;padding:0 4px;border:none;background:transparent;color:var(--text-muted);font:600 13px/1 'Hanken Grotesk';cursor:pointer;">Satın alımları geri yükle</button>
+        </div>
+
+        <div style="flex:1;overflow:hidden;display:flex;flex-direction:column;padding:6px 22px 0;">
+          <div style="display:inline-flex;align-self:flex-start;align-items:center;gap:7px;padding:6px 12px 6px 9px;border-radius:999px;background:color-mix(in oklab, var(--primary) 16%, var(--surface));border:1px solid color-mix(in oklab, var(--primary) 32%, var(--border));margin-top:4px;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="var(--primary)"><path d="M12 2 L13.8 9.4 L21 11.2 L13.8 13 L12 22 L10.2 13 L3 11.2 L10.2 9.4 Z"/></svg>
+            <span style="font:600 12.5px/1 'Hanken Grotesk';color:var(--text);">3/3 ücretsiz kredini kullandın</span>
+          </div>
+
+          <div style="height:34px;color:var(--primary);margin-top:16px;">{{ topWaveC }}</div>
+          <h1 style="margin:14px 0 0;font:700 29px/1.08 'Bricolage Grotesque';letter-spacing:-.025em;text-wrap:balance;">Sınırların kalksın,<br>üretmeye devam et.</h1>
+          <p style="margin:9px 0 0;font:400 14.5px/1.5 'Hanken Grotesk';color:var(--text-muted);">İlk şarkıların harikaydı. Pro ile akışını hiç durdurma — beklemeden, dilediğin kadar üret.</p>
+
+          <div style="display:flex;flex-direction:column;gap:13px;margin-top:18px;">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:color-mix(in oklab, var(--primary) 16%, var(--surface));flex:none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round"><path d="M6 12 C6 8.5 9.5 8.5 12 12 C14.5 15.5 18 15.5 18 12 C18 8.5 14.5 8.5 12 12 C9.5 15.5 6 15.5 6 12 Z"/></svg></span>
+              <div><div style="font:600 14.5px/1.2 'Hanken Grotesk';">Sınırsız üretim</div><div style="font:400 12.5px/1.35 'Hanken Grotesk';color:var(--text-muted);margin-top:1px;">Kredi saymadan dilediğin kadar şarkı</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:color-mix(in oklab, var(--primary) 16%, var(--surface));flex:none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 L4 14 h7 l-1 8 9-12 h-7 z"/></svg></span>
+              <div><div style="font:600 14.5px/1.2 'Hanken Grotesk';">Öncelikli hızlı kuyruk</div><div style="font:400 12.5px/1.35 'Hanken Grotesk';color:var(--text-muted);margin-top:1px;">Sıranı bekleme, parçan önce hazır olsun</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:color-mix(in oklab, var(--primary) 16%, var(--surface));flex:none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 C5 5.5 8 5.5 11 12 C14 18.5 17 18.5 20 12 C20.7 10.5 21.3 10 22 10"/></svg></span>
+              <div><div style="font:600 14.5px/1.2 'Hanken Grotesk';">Daha uzun, yüksek kaliteli parçalar</div><div style="font:400 12.5px/1.35 'Hanken Grotesk';color:var(--text-muted);margin-top:1px;">Stüdyo kalitesi, tam uzunlukta şarkılar</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:color-mix(in oklab, var(--primary) 16%, var(--surface));flex:none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 l7 3 v5 c0 4.6-3.2 7.7-7 9 c-3.8-1.3-7-4.4-7-9 V6 z"/><path d="M9 12 l2 2 l4-4.5"/></svg></span>
+              <div><div style="font:600 14.5px/1.2 'Hanken Grotesk';">Ticari kullanım hakkı</div><div style="font:400 12.5px/1.35 'Hanken Grotesk';color:var(--text-muted);margin-top:1px;">Ürettiğin müziği özgürce yayınla</div></div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:4px;padding:4px;border-radius:14px;background:var(--surface-2);margin-top:20px;flex:none;">
+            <button style="flex:1;height:36px;border:none;border-radius:10px;background:var(--surface);color:var(--text);font:600 13px/1 'Hanken Grotesk';cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.3);">Abonelik</button>
+            <button style="flex:1;height:36px;border:none;border-radius:10px;background:transparent;color:var(--text-muted);font:600 13px/1 'Hanken Grotesk';cursor:pointer;">Kredi paketi</button>
+          </div>
+
+          <div style="display:flex;gap:11px;margin-top:12px;flex:none;">
+            <button style="flex:1;text-align:left;position:relative;border:1.5px solid var(--border);border-radius:18px;background:var(--surface);padding:15px 14px 14px;cursor:pointer;">
+              <div style="display:flex;align-items:center;justify-content:space-between;"><span style="font:600 14px/1 'Hanken Grotesk';color:var(--text-muted);">Aylık</span><span style="width:19px;height:19px;border-radius:50%;border:2px solid var(--border);"></span></div>
+              <div style="display:flex;align-items:baseline;gap:3px;margin-top:14px;"><span style="font:700 26px/1 'Bricolage Grotesque';letter-spacing:-.02em;">₺149</span><span style="font:500 13px/1 'Hanken Grotesk';color:var(--text-muted);">/ay</span></div>
+              <div style="font:400 12px/1.3 'Hanken Grotesk';color:var(--text-muted);margin-top:5px;">Her ay yenilenir</div>
+            </button>
+            <button style="flex:1;text-align:left;position:relative;border:1.5px solid var(--primary);border-radius:18px;background:color-mix(in oklab, var(--primary) 12%, var(--surface));padding:15px 14px 14px;cursor:pointer;box-shadow:0 12px 26px -12px var(--primary);">
+              <div style="position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:4px 11px;border-radius:999px;background:var(--primary);color:var(--on-primary);font:700 10.5px/1 'Hanken Grotesk';letter-spacing:.02em;box-shadow:0 4px 10px -3px var(--primary);">EN POPÜLER</div>
+              <div style="display:flex;align-items:center;justify-content:space-between;"><span style="font:700 14px/1 'Hanken Grotesk';color:var(--text);">Yıllık</span><span style="display:flex;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:var(--primary);"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--on-primary)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 l4.5 4.5 L19 7"/></svg></span></div>
+              <div style="display:flex;align-items:baseline;gap:3px;margin-top:14px;"><span style="font:700 26px/1 'Bricolage Grotesque';letter-spacing:-.02em;">₺89</span><span style="font:500 13px/1 'Hanken Grotesk';color:var(--text-muted);">/ay</span></div>
+              <div style="font:600 12px/1.3 'Hanken Grotesk';color:var(--text);margin-top:5px;">%40 tasarruf · <span style="color:var(--text-muted);font-weight:500;">₺1.069/yıl</span></div>
+            </button>
+          </div>
+        </div>
+
+        <div style="padding:14px 22px 22px;flex:none;background:linear-gradient(0deg, var(--bg) 70%, transparent);">
+          <button style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:54px;border:none;border-radius:16px;background:var(--primary);color:var(--on-primary);font:700 16.5px/1 'Hanken Grotesk';cursor:pointer;box-shadow:0 10px 28px -8px var(--primary);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 L13.8 9.4 L21 11.2 L13.8 13 L12 22 L10.2 13 L3 11.2 L10.2 9.4 Z"/></svg>
+            Pro'ya Geç
+          </button>
+          <div style="text-align:center;font:500 12px/1.5 'Hanken Grotesk';color:var(--text-muted);margin-top:11px;">İstediğin an iptal et · 7 gün ücretsiz</div>
+          <div style="display:flex;align-items:center;justify-content:center;gap:8px;font:500 11.5px/1 'Hanken Grotesk';color:var(--text-muted);margin-top:7px;"><span style="text-decoration:underline;text-underline-offset:2px;">Şartlar</span><span style="opacity:.5;">·</span><span style="text-decoration:underline;text-underline-offset:2px;">Gizlilik</span></div>
+        </div>
+      </div>
+      <div style="font:400 13.5px/1.5 'Hanken Grotesk';color:#6b6358;max-width:360px;">Saf siyah değil, derin kömür gri zemin (#17130F). Spark biraz daha parlak (#FF6B3C) ve token-tint'ler yükseltildi — karanlıkta AA kontrastı korunurken sıcaklık kaybolmuyor.</div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1720,&quot;height&quot;:1010},&quot;flowLayers&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:3,&quot;min&quot;:2,&quot;max&quot;:5,&quot;step&quot;:1,&quot;tsType&quot;:&quot;number&quot;}}">
+class Component extends DCLogic {
+  rand(s){ const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+
+  // Akışkan vibe akışı — overlapping silky ribbons, no peaks / bars / zigzag.
+  flowSvg(o){
+    o = o || {};
+    const w = o.w || 320, h = o.h || 64, layers = o.layers || 3, seed = o.seed || 7;
+    const color = o.color || 'currentColor', baseSw = o.sw || 2.6, mid = h / 2, N = 90;
+    const paths = [];
+    for (let l = 0; l < layers; l++){
+      const amp = (h * 0.30) * (1 - l * 0.16);
+      const f1 = 1.05 + l * 0.22, f2 = 2.2 + l * 0.4;
+      const ph = seed * 0.7 + l * 1.35;
+      const yoff = (l - (layers - 1) / 2) * (h * 0.05);
+      let d = '';
+      for (let i = 0; i <= N; i++){
+        const t = i / N, x = w * t;
+        const env = Math.sin(Math.PI * t); // soft fade-in / fade-out at both ends
+        const y = mid + yoff + env * (amp * Math.sin(2 * Math.PI * f1 * t + ph) + amp * 0.34 * Math.sin(2 * Math.PI * f2 * t + ph * 1.6));
+        d += (i === 0 ? 'M' : ' L') + ' ' + x.toFixed(1) + ' ' + y.toFixed(1);
+      }
+      paths.push(React.createElement('path', { key: l, d, fill: 'none', stroke: color, strokeWidth: baseSw * (1 - l * 0.13), strokeLinecap: 'round', strokeLinejoin: 'round', opacity: 0.92 - l * 0.27 }));
+    }
+    return React.createElement('svg', { viewBox: '0 0 ' + w + ' ' + h, preserveAspectRatio: 'none', style: { display: 'block', width: '100%', height: '100%' } }, paths);
+  }
+
+  renderVals(){
+    const layers = Math.max(2, Math.min(5, this.props.flowLayers ?? 3));
+    return {
+      topWaveA: this.flowSvg({ seed: 12, color: 'currentColor', sw: 2.4, layers }),
+      topWaveB: this.flowSvg({ seed: 18, color: 'currentColor', sw: 2.4, layers }),
+      topWaveC: this.flowSvg({ seed: 12, color: 'currentColor', sw: 2.4, layers }),
+      successWave: this.flowSvg({ seed: 41, color: 'currentColor', sw: 2.8, layers: Math.max(3, layers) })
+    };
+  }
+}
+</script>
+</body>
+</html>
