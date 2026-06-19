@@ -1,6 +1,6 @@
 # vibecraft
 
-Prompt-driven music vibe generator. Describe a mood, get a generated cover + track.
+Prompt tabanlı müzik vibe üreticisi. Bir ruh hali tarif et, sana üretilmiş bir kapak + parça versin.
 
 ## Demo
 
@@ -9,45 +9,47 @@ https://github.com/user-attachments/assets/2cf74a15-308e-44ed-98c4-952dc2948fae
 
 
 
-## Architecture
+## Mimari
 
-Built with Flutter using Clean Architecture (`domain / data / presentation` + `core`),
-`flutter_bloc` for state, `go_router` for navigation, and `get_it` for DI.
+Flutter ile Clean Architecture (`domain / data / presentation` + `core`) kullanılarak
+geliştirildi; durum yönetimi için `flutter_bloc`, navigasyon için `go_router`, bağımlılık
+enjeksiyonu için `get_it`.
 
-The app ships with **two interchangeable backends** behind the `domain/repositories`
-interfaces, selected at build time via the `USE_FIREBASE` flag:
+Uygulama, `domain/repositories` arayüzlerinin arkasında **birbirinin yerine geçebilen iki
+backend** ile gelir; hangisinin kullanılacağı derleme anında `USE_FIREBASE` bayrağıyla seçilir:
 
-- **Mock (default)** — in-memory repositories (`lib/data/repositories/mock_*`). Runs the
-  full app end-to-end with no Firebase, no network, no env vars. This is the demo-critical path.
-- **Firebase** — Firestore + Cloud Functions implementations (`lib/data/repositories/firestore_*`,
-  `firebase_auth_repository.dart`) plus the TypeScript backend in [functions/](functions/),
-  [firestore.rules](firestore.rules) and [firestore.indexes.json](firestore.indexes.json).
-  Emulator-first; see [Run against Firebase](#run-against-firebase).
+- **Mock (varsayılan)** — bellek içi repository'ler (`lib/data/repositories/mock_*`).
+  Firebase, ağ ya da ortam değişkeni olmadan uygulamayı uçtan uca çalıştırır. Demo için
+  kritik olan yol budur.
+- **Firebase** — Firestore + Cloud Functions implementasyonları (`lib/data/repositories/firestore_*`,
+  `firebase_auth_repository.dart`) ve [functions/](functions/) içindeki TypeScript backend'i,
+  [firestore.rules](firestore.rules) ve [firestore.indexes.json](firestore.indexes.json).
+  Emülatör öncelikli; bkz. [Firebase ile çalıştırma](#firebase-ile-çalıştırma).
 
-## Requirements
+## Gereksinimler
 
-- Flutter **3.38.x** (stable channel), Dart SDK `^3.8.1`
-- Xcode (iOS) / Android SDK (Android) for device/emulator runs
-- For the Firebase path: Node.js 18+ and the Firebase CLI (`npm i -g firebase-tools`)
+- Flutter **3.38.x** (stable kanal), Dart SDK `^3.8.1`
+- Cihaz/emülatör çalıştırmaları için Xcode (iOS) / Android SDK (Android)
+- Firebase yolu için: Node.js 18+ ve Firebase CLI (`npm i -g firebase-tools`)
 
-Check your version:
+Sürümünü kontrol et:
 
 ```bash
 flutter --version
 ```
 
-## Setup
+## Kurulum
 
 ```bash
-flutter pub get          # fetch dependencies
-flutter gen-l10n         # generate localizations (tr + en) from lib/l10n/*.arb
+flutter pub get          # bağımlılıkları indir
+flutter gen-l10n         # lib/l10n/*.arb dosyalarından çevirileri (tr + en) üret
 ```
 
-### Firebase config
+### Firebase yapılandırması
 
-The Firebase config files are **not** committed (they hold project keys). Copy the
-templates and fill them with your own Firebase project values — or run
-`flutterfire configure` to regenerate `lib/firebase_options.dart`:
+Firebase yapılandırma dosyaları repoya **dahil edilmez** (proje anahtarlarını içerirler).
+Şablonları kopyalayıp kendi Firebase projenin değerleriyle doldur — ya da
+`lib/firebase_options.dart` dosyasını yeniden üretmek için `flutterfire configure` çalıştır:
 
 ```bash
 cp lib/firebase_options.dart.example          lib/firebase_options.dart
@@ -55,71 +57,71 @@ cp android/app/google-services.json.example   android/app/google-services.json
 cp ios/Runner/GoogleService-Info.plist.example ios/Runner/GoogleService-Info.plist
 ```
 
-For the **mock backend** (default), the placeholder `demo-*` values are enough — no
-real Firebase project is required.
+**Mock backend** (varsayılan) için `demo-*` örnek değerleri yeterlidir — gerçek bir Firebase
+projesine gerek yoktur.
 
-`flutter gen-l10n` is also run automatically by `flutter run` (pubspec has `generate: true`),
-but run it manually after editing any `app_*.arb` file.
+`flutter gen-l10n`, `flutter run` ile otomatik olarak da çalışır (pubspec'te `generate: true`
+var), fakat herhangi bir `app_*.arb` dosyasını düzenledikten sonra elle çalıştır.
 
-## Run (mock backend — default)
+## Çalıştırma (mock backend — varsayılan)
 
 ```bash
-flutter run              # on the selected device/emulator
+flutter run              # seçili cihaz/emülatörde
 ```
 
-No backend or environment variables are required — the mock repositories provide a seeded
-"full" state (2/3 credits + a ready track) for demos. A fresh user starts at 3/3 credits, empty.
+Backend ya da ortam değişkeni gerekmez — mock repository'ler demolar için hazır "dolu" bir
+durum sağlar (2/3 kredi + hazır bir parça). Yeni bir kullanıcı 3/3 kredi ile boş başlar.
 
-## Run against Firebase
+## Firebase ile çalıştırma
 
-The Firebase backend is **emulator-first**. Start the Local Emulator Suite, then run the app
-with `USE_FIREBASE=true`:
+Firebase backend'i **emülatör önceliklidir**. Önce Local Emulator Suite'i başlat, ardından
+uygulamayı `USE_FIREBASE=true` ile çalıştır:
 
 ```bash
-# 1. Build & start the emulators (auth :9099, firestore :8080, functions :5001, UI :4000)
+# 1. Emülatörleri derle ve başlat (auth :9099, firestore :8080, functions :5001, UI :4000)
 cd functions && npm install && npm run serve
 
-# 2. In another terminal, run the app pointed at the emulator
+# 2. Başka bir terminalde uygulamayı emülatöre yönlendirerek çalıştır
 flutter run --dart-define=USE_FIREBASE=true
 ```
 
-On an Android emulator, the host loopback is `10.0.2.2` instead of `127.0.0.1`:
+Android emülatöründe host loopback adresi `127.0.0.1` yerine `10.0.2.2`'dir:
 
 ```bash
 flutter run --dart-define=USE_FIREBASE=true --dart-define=FIREBASE_EMULATOR_HOST=10.0.2.2
 ```
 
-To target the real cloud project instead of the emulator, add
-`--dart-define=USE_FIREBASE_EMULATOR=false`. Functions deploy with `firebase deploy`
-(scheduled functions such as `expireSubscriptions` / `dailyChallenge` require the Blaze plan).
-See [docs/cloud-functions.md](docs/cloud-functions.md) for the callable/trigger reference.
+Emülatör yerine gerçek cloud projesini hedeflemek için `--dart-define=USE_FIREBASE_EMULATOR=false`
+ekle. Functions, `firebase deploy` ile dağıtılır (`expireSubscriptions` / `dailyChallenge` gibi
+zamanlanmış fonksiyonlar Blaze planı gerektirir). Callable/trigger referansı için
+[docs/cloud-functions.md](docs/cloud-functions.md) dosyasına bak.
 
-## Verify
+## Doğrulama
 
 ```bash
-flutter analyze                       # static analysis — must be clean
-flutter test                          # unit/widget tests
-npm --prefix functions run lint       # TypeScript type-check (functions)
+flutter analyze                       # statik analiz — temiz olmalı
+flutter test                          # birim/widget testleri
+npm --prefix functions run lint       # TypeScript tip kontrolü (functions)
 ```
 
-## App identity
+## Uygulama kimliği
 
-- Dart package: `vibecraft`
+- Dart paketi: `vibecraft`
 - Application ID / iOS bundle: `com.vibecraft.app`
 
-## Project layout
+## Proje yapısı
 
 ```
 lib/
-  config/        Env flags (USE_FIREBASE, emulator host/ports)
-  core/          theme, routing, DI, network, storage, l10n glue
-  domain/        entities, repository interfaces, pure-Dart services
-  data/          repository implementations (mock_* and firestore_*)
-  presentation/  screens, cubits, shared widgets
-functions/       Cloud Functions (TypeScript): callables, triggers, scheduled jobs
-firestore.rules  security rules · firestore.indexes.json  composite indexes
-docs/plans/      phased delivery plan (K1…) + PROGRESS.md (single source of truth)
-docs/            cloud-functions.md reference, design specs
+  config/        Ortam bayrakları (USE_FIREBASE, emülatör host/portları)
+  core/          tema, yönlendirme, DI, network, storage, l10n bağlayıcıları
+  domain/        entity'ler, repository arayüzleri, saf Dart servisleri
+  data/          repository implementasyonları (mock_* ve firestore_*)
+  presentation/  ekranlar, cubit'ler, ortak widget'lar
+functions/       Cloud Functions (TypeScript): callable'lar, trigger'lar, zamanlanmış işler
+firestore.rules  güvenlik kuralları · firestore.indexes.json  bileşik indeksler
+docs/plans/      fazlı teslim planı (K1…) + PROGRESS.md (tek doğruluk kaynağı)
+docs/            cloud-functions.md referansı, tasarım dokümanları
 ```
 
-See [docs/plans/PROGRESS.md](docs/plans/PROGRESS.md) for status across all phases.
+Tüm fazlardaki durum için [docs/plans/PROGRESS.md](docs/plans/PROGRESS.md) dosyasına bak.
