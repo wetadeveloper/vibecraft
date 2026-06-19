@@ -4,16 +4,10 @@ Prompt-driven music vibe generator. Describe a mood, get a generated cover + tra
 
 ## Demo
 
-<!--
-  Bu satırı GitHub üzerinde README'yi düzenlerken videonla değiştir:
-  1. github.com'da bu dosyada "Edit" → düzenleyiciyi aç
-  2. Kaydettiğin .mp4 / .mov dosyasını aşağıdaki yorumun olduğu yere SÜRÜKLE-BIRAK
-  3. GitHub otomatik olarak şuna benzer bir satır ekler (oynatıcı README'de gömülü görünür):
-     https://github.com/user-attachments/assets/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-  4. Bu yorum bloğunu silebilirsin.
--->
 
-> 🎬 _Demo videosu buraya eklenecek._
+https://github.com/user-attachments/assets/2cf74a15-308e-44ed-98c4-952dc2948fae
+
+
 
 ## Architecture
 
